@@ -1,0 +1,16 @@
+Nesta wiki encontra-se o manual de uso do Projeto Antenas.
+
+Disciplina: Laboratório de Projeto de Banco de Dados
+
+Professor: EDUARDO SAKAUE
+
+Equipe:
+* BRUNO AKIRA OTA
+* CARLOS HENRIQUE MONTEIRO NETO
+* LETICIA MACEDO PRUDENTE DE CARVALHO
+* MATHEUS ROCHA DA SILVA
+* THAÍS BITENCOURT DE MENESES
+* VANESSA BESSA DIOGENES CASTELLANO
+* YAN RODRIGUES DE AZEVEDO
+
+São José dos Campos / 2020
