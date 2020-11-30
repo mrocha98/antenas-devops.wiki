@@ -1,8 +1,10 @@
 # [Autenticação](Autenticação)
 
-# Aluno
+[Criar uma nova conta](https://github.com/mrocha98/antenas-devops/wiki/Autentica%C3%A7%C3%A3o#criar-uma-nova-conta)
 
-[Acesso](Aluno-acesso)
+[Login](https://github.com/mrocha98/antenas-devops/wiki/Autentica%C3%A7%C3%A3o#login)
+
+# Aluno
 
 [Dashboard](Aluno-dashboard)
 
